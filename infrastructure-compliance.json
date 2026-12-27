@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.1.1",
+  "projectName": "shieldstrike-app",
+  "profile": "capacitor-mobile",
+  "multilingual": true,
+  "commerceSurface": false,
+  "isGreenfield": true,
+  "replacesIndexedDeployment": false,
+  "exceptions": [],
+  "verificationEvidence": {
+    "frozenInstall": {
+      "status": "PASS",
+      "command": "npm ci --dry-run --ignore-scripts --no-audit --no-fund",
+      "exitCode": 0,
+      "artifact": "evidence/frozen-install.json"
+    },
+    "build": {
+      "status": "PASS",
+      "command": "npm run build",
+      "exitCode": 0,
+      "artifact": "evidence/build.json"
+    },
+    "typecheck": {
+      "status": "PASS",
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "artifact": "evidence/typecheck.json"
+    },
+    "lint": {
+      "status": "PASS",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "artifact": "evidence/lint.json"
+    },
+    "tests": {
+      "status": "PASS",
+      "command": "npx vitest run --reporter=json --outputFile=evidence/tests.json",
+      "exitCode": 0,
+      "artifact": "evidence/tests.json"
+    },
+    "dependencyAudit": {
+      "status": "PASS",
+      "command": "npm audit --omit=dev --json",
+      "exitCode": 0,
+      "artifact": "evidence/dependency-audit.json"
+    },
+    "realDeviceOrPackaged": {
+      "status": "UNVERIFIED",
+      "detail": "Phase 2B debug APK compiled via Gradle assembleDebug with 16/16 JUnit tests and 33/33 Vitest tests passing; physical Android device verification of WorkManager sync, biometric prompt, stealth launcher aliases, local daily notifications, and partner OTP/cooldown flows is pending user device testing."
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "version": "1.0.0",
+  "locale": "en",
+  "lessons": [
+    {
+      "id": "en-01",
+      "day": 1,
+      "cohort": "0d",
+      "topic": "environmental-friction",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Design your environment, not just willpower",
+      "body": "When fatigue sets in, split-second willpower drops sharply. Reliable technical friction keeps your decisions aligned with your values even on low-energy days.",
+      "action": "Charge your phone outside arm's reach of your bed tonight."
+    },
+    {
+      "id": "en-02",
+      "day": 2,
+      "cohort": "1-3d",
+      "topic": "urge-surfing",
+      "notificationTitle": "Your focus note is ready",
+      "title": "An urge rises, peaks, and subsides",
+      "body": "Behavioral research shows an urge wave typically crests within 10 to 20 minutes and fades when not fed. You do not need to fight it—only observe and outlast it.",
+      "action": "When tension rises, spend 3 minutes on slow 4-second box breathing."
+    },
+    {
+      "id": "en-03",
+      "day": 3,
+      "cohort": "1-3d",
+      "topic": "halt",
+      "notificationTitle": "Daily focus note",
+      "title": "Check the four core signals (HALT)",
+      "body": "Many sudden impulses are disguised distress signals: Hungry, Angry, Lonely, or Tired. Naming the underlying need cuts the intensity in half.",
+      "action": "Before acting on an impulse, pause and check: am I hungry, angry, lonely, or tired?"
+    },
+    {
+      "id": "en-04",
+      "day": 4,
+      "cohort": "4-7d",
+      "topic": "dopamine",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Recalibrating your reward baseline",
+      "body": "Supernormal digital stimuli temporarily flatten everyday motivation. Stepping back lets your dopamine sensitivity recover so ordinary life feels engaging again.",
+      "action": "Take a 20-minute phone-free walk or read calmly today."
+    },
+    {
+      "id": "en-05",
+      "day": 5,
+      "cohort": "4-7d",
+      "topic": "sleep-hygiene",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Sleep protects prefrontal control",
+      "body": "Your prefrontal cortex governs deliberate self-regulation and is the first region impaired by sleep debt. Consistent sleep is one of your strongest stability anchors.",
+      "action": "Set a firm screen-off time at least 30 minutes before bed."
+    },
+    {
+      "id": "en-06",
+      "day": 6,
+      "cohort": "4-7d",
+      "topic": "boredom",
+      "notificationTitle": "Daily focus note",
+      "title": "Boredom is not an emergency",
+      "body": "Habits often form around filling every quiet gap with instant stimulation. Sitting through a few minutes of stillness strengthens your capacity for deep focus.",
+      "action": "At the first sign of restlessness, sit quietly for 5 minutes with a glass of water."
+    },
+    {
+      "id": "en-07",
+      "day": 7,
+      "cohort": "4-7d",
+      "topic": "neuroplasticity",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Week one and early neural remodeling",
+      "body": "Seven consecutive days of deliberate choices begin reinforcing calmer neural pathways. Each impulse you ride out teaches your brain a steadier response.",
+      "action": "Review and log your first week's steadiness check-in in the Stats tab."
+    },
+    {
+      "id": "en-08",
+      "day": 9,
+      "cohort": "8-14d",
+      "topic": "stress-regulation",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Real relief vs. short-term escape",
+      "body": "Acute stress pushes the brain toward fast numbing loops. Brief physical movement, slow exhales, or writing down stressors discharges tension cleanly.",
+      "action": "Whenever pressure spikes today, stand up for 2 minutes and stretch."
+    },
+    {
+      "id": "en-09",
+      "day": 11,
+      "cohort": "8-14d",
+      "topic": "cue-awareness",
+      "notificationTitle": "Daily focus note",
+      "title": "Interrupt the chain early",
+      "body": "Unwanted habits rarely begin out of nowhere; they follow predictable cues like late-night scrolling or fatigue. Stepping out at step one is far easier than resisting at step five.",
+      "action": "Identify one high-risk window in your day and plan a simple default routine."
+    },
+    {
+      "id": "en-10",
+      "day": 14,
+      "cohort": "8-14d",
+      "topic": "neuroplasticity",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Two weeks of lower cue reactivity",
+      "body": "After two steady weeks away from high-intensity triggers, the gap between noticing a cue and choosing your response becomes noticeably wider and calmer.",
+      "action": "Re-read your 'Why I Started' note and refine it if your clarity has deepened."
+    },
+    {
+      "id": "en-11",
+      "day": 16,
+      "cohort": "15-30d",
+      "topic": "dopamine",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Natural enjoyment returns",
+      "body": "As baseline dopamine steadies, real-world rewards—conversation, craft, exercise, and learning—begin feeling naturally energizing again.",
+      "action": "Dedicate 30 uninterrupted minutes today to a skill or hobby you care about."
+    },
+    {
+      "id": "en-12",
+      "day": 18,
+      "cohort": "15-30d",
+      "topic": "cognitive-reframing",
+      "notificationTitle": "Daily focus note",
+      "title": "Recognizing the 'just one quick peek' trap",
+      "body": "Around week three, curiosity or self-testing thoughts often appear. Labeling them as an old automatic pattern strips away their false urgency.",
+      "action": "When a testing thought appears, calmly label it 'curiosity trap' and pivot."
+    },
+    {
+      "id": "en-13",
+      "day": 21,
+      "cohort": "15-30d",
+      "topic": "sleep-hygiene",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Morning light anchors your circadian rhythm",
+      "body": "Getting 10 minutes of outdoor light within an hour of waking stabilizes mood, daytime energy, and evening melatonin—cutting late-night vulnerability.",
+      "action": "Step outside into natural daylight for a few minutes tomorrow morning."
+    },
+    {
+      "id": "en-14",
+      "day": 24,
+      "cohort": "15-30d",
+      "topic": "halt",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Genuine connection calms isolation triggers",
+      "body": "Isolation amplifies compulsive loops. Even a brief phone call or shared coffee with a trusted friend or family member helps regulate your nervous system.",
+      "action": "Reach out for one real, unhurried conversation today."
+    },
+    {
+      "id": "en-15",
+      "day": 27,
+      "cohort": "15-30d",
+      "topic": "urge-surfing",
+      "notificationTitle": "Daily focus note",
+      "title": "Staying calm through unexpected waves",
+      "body": "A sudden wave after weeks of calm does not erase your progress. Your composed response—not the absence of thoughts—is what measures real resilience.",
+      "action": "Change rooms, open a window, and let the moment pass without over-analyzing it."
+    },
+    {
+      "id": "en-16",
+      "day": 30,
+      "cohort": "15-30d",
+      "topic": "neuroplasticity",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Thirty days of deliberate focus",
+      "body": "A full month of steadiness shows you are not merely avoiding a habit—you are actively building a clearer, calmer way of spending your attention.",
+      "action": "Write down one constructive goal for your second month in work, study, or health."
+    },
+    {
+      "id": "en-17",
+      "day": 34,
+      "cohort": "31-60d",
+      "topic": "environmental-friction",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Keep guardrails up when feeling confident",
+      "body": "After day 30, it is common to feel tempted to remove locks or filters. Guardrails are not built for calm days—they protect you on rare high-stress nights.",
+      "action": "Leave your protection settings enabled as a quiet, permanent background habit."
+    },
+    {
+      "id": "en-18",
+      "day": 38,
+      "cohort": "31-60d",
+      "topic": "stress-regulation",
+      "notificationTitle": "Daily focus note",
+      "title": "Movement clears excess stress chemistry",
+      "body": "Regular physical activity metabolizes stress hormones and channels restless nervous energy productively. Even 20 minutes makes a measurable difference.",
+      "action": "Fit in a brisk walk, short workout, or mobility session today."
+    },
+    {
+      "id": "en-19",
+      "day": 42,
+      "cohort": "31-60d",
+      "topic": "dopamine",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Deep work as a sustainable reward",
+      "body": "Finishing a meaningful task without distraction generates quiet, durable satisfaction that fleeting digital hits can never replicate.",
+      "action": "Complete one 45-minute deep focus block with notifications silenced."
+    },
+    {
+      "id": "en-20",
+      "day": 46,
+      "cohort": "31-60d",
+      "topic": "cognitive-reframing",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Treat patterns as data, never self-judgment",
+      "body": "Harsh self-criticism spikes stress and fuels the very impulse cycle you want to leave behind. Curious, factual observation helps you adjust cleanly.",
+      "action": "Check your Stats log to spot which habits correlate with your calmest days."
+    },
+    {
+      "id": "en-21",
+      "day": 50,
+      "cohort": "31-60d",
+      "topic": "sleep-hygiene",
+      "notificationTitle": "Daily focus note",
+      "title": "A calm wind-down ritual",
+      "body": "Spending the last 30 minutes of the evening off bright screens signals safety to your nervous system and removes late-night autopilot scrolling.",
+      "action": "Swap late scrolling tonight for a paper book or quiet audio."
+    },
+    {
+      "id": "en-22",
+      "day": 55,
+      "cohort": "31-60d",
+      "topic": "boredom",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Clarity emerges in uncrowded space",
+      "body": "When your mind is no longer saturated with constant short-form stimulation, room opens up for creative thinking and long-range planning.",
+      "action": "Spend 10 minutes jotting down ideas or plans on paper without your phone nearby."
+    },
+    {
+      "id": "en-23",
+      "day": 60,
+      "cohort": "31-60d",
+      "topic": "neuroplasticity",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Sixty days of quieter baselines",
+      "body": "Two months of consistent choices gradually turn effortful restraint into your new everyday default, freeing up attention for what matters most.",
+      "action": "Take a quiet moment to acknowledge the steadiness you built day by day."
+    },
+    {
+      "id": "en-24",
+      "day": 65,
+      "cohort": "61-90d",
+      "topic": "halt",
+      "notificationTitle": "Daily focus note",
+      "title": "Steady fuel supports steady mood",
+      "body": "Sharp blood-sugar swings and dehydration quietly raise irritability and decision fatigue. Simple physical care forms a real foundation for mental calm.",
+      "action": "Prioritize steady hydration and balanced meals today."
+    },
+    {
+      "id": "en-25",
+      "day": 70,
+      "cohort": "61-90d",
+      "topic": "stress-regulation",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "The physiological sigh for rapid calm",
+      "body": "Two short inhales through the nose followed by one slow, extended exhale directly lowers heart rate and calms autonomic stress in under a minute.",
+      "action": "Practice three calm cycles with an extended exhale right now."
+    },
+    {
+      "id": "en-26",
+      "day": 75,
+      "cohort": "61-90d",
+      "topic": "cue-awareness",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Curate your daily digital diet",
+      "body": "Your mental bandwidth mirrors what you repeatedly feed it. Quietly unfollowing high-noise, provocative feeds reduces daily friction effortlessly.",
+      "action": "Mute or unfollow a few noisy channels or accounts today."
+    },
+    {
+      "id": "en-27",
+      "day": 80,
+      "cohort": "61-90d",
+      "topic": "dopamine",
+      "notificationTitle": "Daily focus note",
+      "title": "Quiet consistency over intense bursts",
+      "body": "Long-term steadiness is not built on dramatic highs; it grows from small, repeatable decisions made calmly on ordinary days.",
+      "action": "Follow through on one modest, positive routine today without perfectionism."
+    },
+    {
+      "id": "en-28",
+      "day": 85,
+      "cohort": "61-90d",
+      "topic": "urge-surfing",
+      "notificationTitle": "Your daily focus note is ready",
+      "title": "Shifting from resistance to focused living",
+      "body": "At this stage you are no longer merely resisting an old pattern—you are living as someone who protects their attention, sleep, and presence.",
+      "action": "Reflect on where you want to invest the focus you have reclaimed."
+    },
+    {
+      "id": "en-29",
+      "day": 90,
+      "cohort": "61-90d",
+      "topic": "neuroplasticity",
+      "notificationTitle": "Your focus note is ready",
+      "title": "Ninety days of consolidated habits",
+      "body": "Crossing 90 days marks a major consolidation point. Your brain has practiced healthier ways to handle stress, rest, and focus across every kind of week.",
+      "action": "Look back over the past 90 days and keep your lightweight guardrails in place."
+    },
+    {
+      "id": "en-30",
+      "day": 91,
+      "cohort": "90d+",
+      "topic": "environmental-friction",
+      "notificationTitle": "Daily focus note",
+      "title": "Simple maintenance for lasting calm",
+      "body": "Digital hygiene works best when it feels as ordinary as brushing your teeth—quiet, steady, and effortless to keep running.",
+      "action": "Do a brief weekly check-in on your sleep, movement, and focus habits."
+    }
+  ]
+}

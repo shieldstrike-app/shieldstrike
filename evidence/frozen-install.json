@@ -1,0 +1,6 @@
+{
+  "timestampUtc": "2026-12-26T12:52:17.6291900Z",
+  "output": "up to date in 454ms",
+  "command": "npm ci --dry-run --ignore-scripts --no-audit --no-fund",
+  "exitCode": 0
+}

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="alias_notes_name">یادداشت‌یار</string>
+    <string name="alias_calc_name">ماشین‌حساب ساده</string>
+
+    <string name="accessibility_service_label">شیلداسترایک</string>
+    <string name="accessibility_service_description">آدرس مرورگرها و تنظیمات محافظت را به‌صورت کاملاً محلی روی دستگاه بررسی می‌کند تا سپر تمرکز شما فعال بماند. هیچ داده‌ای از دستگاه خارج نمی‌شود.</string>
+    <string name="device_admin_label">محافظت شیلداسترایک</string>
+    <string name="device_admin_description">تا زمانی که قفل محافظ تنظیمات فعال است، از حذف ناگهانی برنامه جلوگیری می‌کند.</string>
+    <string name="device_admin_add_explanation">محافظت ضدحذف را فعال می‌کند تا تغییر تنظیمات تنها پس از بازگشایی قفل داخل برنامه ممکن باشد.</string>
+    <string name="device_admin_disable_warning">محافظت فعال است. برای غیرفعال‌سازی سرپرست دستگاه، ابتدا قفل محافظ تنظیمات را داخل برنامه باز کنید.\n\nProtection is active. Unlock Settings Protection inside the app before disabling Device Admin.</string>
+
+    <!-- Block overlay confidential copy (Persian) -->
+    <string name="overlay_badge_content_blocked">محافظت فعال</string>
+    <string name="overlay_title_content_blocked">این صفحه متوقف شد</string>
+    <string name="overlay_body_content_blocked">برای حفظ تمرکز و آرامش شما، دسترسی به این صفحه محدود شده است. یک نفس عمیق بکشید و به مسیر خود برگردید.</string>
+
+    <string name="overlay_badge_anti_tamper">قفل محافظ تنظیمات</string>
+    <string name="overlay_title_anti_tamper">تنظیمات محافظت قفل است</string>
+    <string name="overlay_body_anti_tamper">برای تغییر وضعیت محافظت یا دسترسی‌های برنامه، ابتدا قفل محافظ تنظیمات را داخل برنامه باز کنید.</string>
+
+    <string name="overlay_badge_mindful_pause">مکث آگاهانه</string>
+    <string name="overlay_title_mindful_pause">یک نفس آرام بکشید</string>
+    <string name="overlay_body_mindful_pause">مدتی است در حال پیمایش هستید. لحظه‌ای مکث کنید، حال خود را بسنجید و با آگاهی تصمیم بگیرید.</string>
+
+    <string name="overlay_action_home">بازگشت به صفحه اصلی</string>
+    <string name="overlay_action_panic">باز کردن پروتکل اضطراری</string>
+
+    <!-- Local DNS VPN stealth notification (neutral copy) -->
+    <string name="vpn_notification_channel_name">سرویس تمرکز</string>
+    <string name="vpn_notification_title">سرویس تمرکز فعال است</string>
+    <string name="vpn_notification_body">پایش محلی روی دستگاه در حال اجراست.</string>
+</resources>

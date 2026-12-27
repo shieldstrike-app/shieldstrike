@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme (Midnight Sanctuary dark chrome) -->
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/ss_canvas</item>
+        <item name="colorPrimaryDark">@color/ss_canvas</item>
+        <item name="colorAccent">@color/ss_accent_sky</item>
+        <item name="android:windowBackground">@color/ss_canvas</item>
+        <item name="android:statusBarColor">@color/ss_canvas</item>
+        <item name="android:navigationBarColor">@color/ss_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/ss_canvas</item>
+        <item name="android:statusBarColor">@color/ss_canvas</item>
+        <item name="android:navigationBarColor">@color/ss_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="colorPrimary">@color/ss_canvas</item>
+        <item name="colorPrimaryDark">@color/ss_canvas</item>
+        <item name="colorAccent">@color/ss_accent_sky</item>
+    </style>
+
+    <!-- Android 12+ SplashScreen API + seamless pre-API-31 Midnight Sanctuary dark splash -->
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ss_canvas</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+        <item name="android:background">@drawable/splash</item>
+        <item name="android:windowBackground">@color/ss_canvas</item>
+        <item name="android:statusBarColor">@color/ss_canvas</item>
+        <item name="android:navigationBarColor">@color/ss_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.ShieldStrike.Overlay" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/ss_canvas</item>
+        <item name="android:statusBarColor">@color/ss_canvas</item>
+        <item name="android:navigationBarColor">@color/ss_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="colorPrimary">@color/ss_canvas</item>
+        <item name="colorPrimaryDark">@color/ss_canvas</item>
+        <item name="colorAccent">@color/ss_accent_sky</item>
+    </style>
+</resources>

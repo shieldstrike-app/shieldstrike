@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Android 13+ Material You monochrome silhouette inside the 66dp adaptive safe zone -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.86"
+        android:scaleY="0.86">
+
+        <!-- Clean geometric shield outline -->
+        <path
+            android:pathData="M247,118L154,154C146.8,156.8 142,163.7 142,171.5V245.5C142,317.8 187.6,375.6 252.4,395.2C254.8,395.9 257.2,395.9 259.6,395.2C324.4,375.6 370,317.8 370,245.5V171.5C370,163.7 365.2,156.8 358,154L265,118C259.2,115.7 252.8,115.7 247,118Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineJoin="round"
+            android:strokeWidth="24" />
+
+        <!-- Protection checkmark emblem -->
+        <path
+            android:pathData="M204,262L242,300L316,216"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="26" />
+    </group>
+</vector>

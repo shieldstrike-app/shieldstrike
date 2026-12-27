@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T00:00:00Z",
+  "primaryApiBaseUrl": "https://shieldstrike.is-a.dev",
+  "fallbackDiscoveryUrl": "https://shieldstrike-app.github.io/endpoints.json",
+  "mirrorBlocklistUrl": "https://shieldstrike-app.github.io/blocklists/blocklist_latest.json.gz",
+  "mirrorContentBaseUrl": "https://shieldstrike-app.github.io/content",
+  "donateUrl": "https://shieldstrike-app.github.io/donate",
+  "repo": "https://github.com/shieldstrike-app/shieldstrike"
+}

@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+coverage/
+audit-out/
+evidence/*.log
+!evidence/.gitkeep
+
+# Environment & Secrets (NEVER commit)
+secrets/
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*service-account*.json
+google-services.json
+*.pem
+*.key
+
+# Android / Gradle / Keystores
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/app/google-services.json
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Temporary deployment helpers (NEVER commit)
+deploy_*.py
+
+# Backend local data
+backend/data/compiled/
+backend/dist/
+backend/node_modules/
+
+# Local AI agent skills (not app source)
+.agents/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

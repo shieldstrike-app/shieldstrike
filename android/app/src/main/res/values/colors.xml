@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#070B14</color>
+    <color name="colorPrimaryDark">#070B14</color>
+    <color name="colorAccent">#38BDF8</color>
+
+    <!-- Midnight Sanctuary locked palette -->
+    <color name="ss_canvas">#070B14</color>
+    <color name="ss_surface">#101726</color>
+    <color name="ss_surface_border">#24324B</color>
+    <color name="ss_text_primary">#F8FAFC</color>
+    <color name="ss_text_secondary">#94A3B8</color>
+    <color name="ss_accent_sky">#38BDF8</color>
+    <color name="ss_protection_teal">#2DD4BF</color>
+    <color name="ss_panic_rose">#E11D48</color>
+    <color name="ss_panic_rose_end">#BE123C</color>
+    <color name="ss_panic_ripple">#40FFFFFF</color>
+    <color name="ss_home_button_bg">#162033</color>
+    <color name="ss_home_button_border">#2B3B56</color>
+    <color name="ss_home_ripple">#2694A3B8</color>
+    <color name="ss_badge_bg">#1A2DD4BF</color>
+    <color name="ss_badge_border">#402DD4BF</color>
+    <color name="ss_icon_bg">#1A38BDF8</color>
+    <color name="ss_icon_border">#3338BDF8</color>
+</resources>

@@ -1,0 +1,4 @@
+# ShieldStrike Community Blocklist Additions
+# One valid root domain per line; lines starting with # are ignored.
+# Merged automatically by backend/scripts/compile-blocklist.ts alongside upstream lists
+# and approved rows in MySQL blocklist_reports.

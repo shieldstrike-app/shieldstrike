@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Centered comfortably inside Android 12+ SplashScreen 160dp inner safe circle -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.54"
+        android:scaleY="0.54">
+
+        <!-- Subtle outer architectural shield halo -->
+        <path
+            android:fillAlpha="0.62"
+            android:fillColor="#101726"
+            android:pathData="M246,104.5L143,144.4C134,147.9 128,156.5 128,166.2V245.5C128,320.2 177.2,385.4 247.4,407.6C253,409.4 259,409.4 264.6,407.6C334.8,385.4 384,320.2 384,245.5V166.2C384,156.5 378,147.9 369,144.4L266,104.5C259.6,102 252.4,102 246,104.5Z"
+            android:strokeAlpha="0.22"
+            android:strokeColor="#94A3B8"
+            android:strokeWidth="4" />
+
+        <!-- Left/Upper faceted ShieldStrike wing -->
+        <path android:pathData="M247,118L154,154C146.8,156.8 142,163.7 142,171.5V245.5C142,288.2 156.8,324.8 181,349.1L324,140.8L265,118C259.2,115.7 252.8,115.7 247,118Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="366"
+                    android:endY="394"
+                    android:startX="142"
+                    android:startY="116"
+                    android:type="linear">
+                    <item android:color="#FF38BDF8" android:offset="0.0" />
+                    <item android:color="#FF818CF8" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Right/Lower faceted ShieldStrike wing -->
+        <path android:pathData="M342,147.8L196.8,364.2C213.6,378.8 233.6,389.4 252.4,395.2C254.8,395.9 257.2,395.9 259.6,395.2C324.4,375.6 370,317.8 370,245.5V171.5C370,163.7 365.2,156.8 358,154L342,147.8Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="372"
+                    android:endY="396"
+                    android:startX="196"
+                    android:startY="148"
+                    android:type="linear">
+                    <item android:color="#7538BDF8" android:offset="0.0" />
+                    <item android:color="#57818CF8" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Dark contrast channel behind checkmark -->
+        <path
+            android:pathData="M206,262L242,298L318,214"
+            android:strokeAlpha="0.8"
+            android:strokeColor="#070B14"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="38" />
+
+        <!-- Protection teal checkmark core -->
+        <path
+            android:pathData="M206,262L242,298L318,214"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="22">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:endX="320"
+                    android:endY="212"
+                    android:startX="204"
+                    android:startY="264"
+                    android:type="linear">
+                    <item android:color="#FF2DD4BF" android:offset="0.0" />
+                    <item android:color="#FF5EEAD4" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

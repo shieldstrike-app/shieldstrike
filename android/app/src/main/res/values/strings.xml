@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ShieldStrike</string>
+    <string name="title_activity_main">ShieldStrike</string>
+    <string name="package_name">io.github.shieldstrike.app</string>
+    <string name="custom_url_scheme">io.github.shieldstrike.app</string>
+
+    <!-- Stealth launcher aliases -->
+    <string name="alias_notes_name">QuickNotes</string>
+    <string name="alias_calc_name">SimpleCalc</string>
+
+    <!-- Native services metadata -->
+    <string name="accessibility_service_label">ShieldStrike</string>
+    <string name="accessibility_service_description">Monitors browser addresses and protection settings locally on your device to keep your focus shield active. Zero data leaves your device.</string>
+    <string name="device_admin_label">ShieldStrike Protection</string>
+    <string name="device_admin_description">Prevents accidental or impulsive uninstallation while your settings lock is active.</string>
+    <string name="device_admin_add_explanation">Enables anti-uninstall protection so protection settings can only be changed after unlocking inside the app.</string>
+    <string name="device_admin_disable_warning">محافظت فعال است. برای غیرفعال‌سازی سرپرست دستگاه، ابتدا قفل محافظ تنظیمات را داخل برنامه باز کنید.\n\nProtection is active. Unlock Settings Protection inside the app before disabling Device Admin.</string>
+
+    <!-- Block overlay confidential copy (English) -->
+    <string name="overlay_badge_content_blocked">Protection Active</string>
+    <string name="overlay_title_content_blocked">Access Paused</string>
+    <string name="overlay_body_content_blocked">This page was paused to protect your focus. Take a calm breath and return to what matters.</string>
+
+    <string name="overlay_badge_anti_tamper">Settings Protection Lock</string>
+    <string name="overlay_title_anti_tamper">Protection Settings Locked</string>
+    <string name="overlay_body_anti_tamper">To adjust protection or system permissions, unlock Settings Protection inside the app first.</string>
+
+    <string name="overlay_badge_mindful_pause">Mindful Pause</string>
+    <string name="overlay_title_mindful_pause">Take a Short Breath</string>
+    <string name="overlay_body_mindful_pause">You have been scrolling for a while. Pause for a moment, check in with yourself, and choose what comes next.</string>
+
+    <string name="overlay_action_home">Return Home</string>
+    <string name="overlay_action_panic">Open Panic Protocol</string>
+
+    <!-- Local DNS VPN stealth notification (neutral copy) -->
+    <string name="vpn_notification_channel_name">Focus Service</string>
+    <string name="vpn_notification_title">Focus service active</string>
+    <string name="vpn_notification_body">On-device local filtering is running.</string>
+</resources>

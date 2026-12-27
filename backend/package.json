@@ -1,0 +1,37 @@
+{
+  "name": "shieldstrike-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "db:migrate": "tsx scripts/run-migrations.ts latest",
+    "db:rollback": "tsx scripts/run-migrations.ts rollback",
+    "compile:blocklist": "tsx scripts/compile-blocklist.ts",
+    "broadcast:cohort": "tsx scripts/broadcast-cohort.ts"
+  },
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "knex": "3.3.0",
+    "mysql2": "3.27.0",
+    "next-connect": "1.0.0",
+    "nodemailer": "11.4.0",
+    "objection": "3.9.6",
+    "ultimate-express": "2.2.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/nodemailer": "8.0.2",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "3.2.7"
+  }
+}

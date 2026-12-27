@@ -1,0 +1,153 @@
+@import "tailwindcss";
+/* Bundled SIL OFL fonts: Vazirmatn for fa, Plus Jakarta Sans for en, JetBrains Mono for lock strings. */
+@import "@fontsource-variable/plus-jakarta-sans/index.css";
+@import "@fontsource-variable/jetbrains-mono/index.css";
+@import "./app.css";
+
+/*
+ * Vazirmatn declared directly with metric overrides so Persian glyphs sit optically centered
+ * in their line box without shifting total line height.
+ */
+@font-face {
+  font-family: "Vazirmatn Variable";
+  font-weight: 100 900;
+  font-display: swap;
+  ascent-override: 111%;
+  descent-override: 45%;
+  src: url("@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+20-2F, U+3A-40, U+A0, U+AB, U+BB, U+600-6FF, U+200C-200F, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+@font-face {
+  font-family: "Vazirmatn Variable";
+  font-weight: 100 900;
+  font-display: swap;
+  ascent-override: 111%;
+  descent-override: 45%;
+  src: url("@fontsource-variable/vazirmatn/files/vazirmatn-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+30-39, U+41-5A, U+61-7A, U+2013-2014, U+2018-201E, U+2022, U+2026;
+}
+
+:root {
+  /* Locked Midnight Sanctuary palette tokens */
+  --ss-canvas: #070b14;
+  --ss-surface: #101726;
+  --ss-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
+  --ss-line: rgba(148, 163, 184, 0.14);
+  --ss-text: #f8fafc;
+  --ss-muted: #94a3b8;
+  --ss-dim: #8899b2;
+  --ss-accent-start: #38bdf8;
+  --ss-accent-end: #818cf8;
+  --ss-shield: #2dd4bf;
+  --ss-rose: #e11d48;
+  --ss-rose-light: #fb7185;
+
+  /* DXE pack-ui-craft.md locked motion curves (no ease-in) */
+  --ease-ui-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-ui-move: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-ui-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+
+html,
+body,
+#root {
+  min-block-size: 100dvh;
+  margin: 0;
+  overscroll-behavior: none;
+  background-color: var(--ss-canvas);
+  color: var(--ss-text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="fa"] {
+  font-family: "Vazirmatn Variable", sans-serif;
+}
+
+html[lang="en"] {
+  font-family: "Plus Jakarta Sans Variable", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea,
+select {
+  font-size: 16px; /* Prevents mobile WebView auto-zoom */
+}
+
+/* First-class Persian RTL cursive guards (DXE + WIE) */
+html[lang="fa"],
+html[lang="fa"] :not(.ltr-token):not([dir="ltr"]) {
+  letter-spacing: 0 !important;
+}
+
+html[lang="fa"] h1,
+html[lang="fa"] h2,
+html[lang="fa"] h3 {
+  line-height: 1.32;
+}
+
+html[lang="fa"] p {
+  line-height: 1.72;
+}
+
+.ltr-token {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion MUST stay last so nothing above overrides it. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ss-press:not(:disabled):active,
+  .ss-switch:active,
+  .ss-tag button:active,
+  .ss-tab:active,
+  .ss-tab[data-lit] svg,
+  .ss-breath-ring {
+    transform: none !important;
+  }
+
+  .ss-press:not(:disabled):active {
+    opacity: 0.84;
+  }
+
+  .ss-milestone-glow {
+    display: none !important;
+  }
+}

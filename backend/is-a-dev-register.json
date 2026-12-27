@@ -1,0 +1,13 @@
+{
+  "description": "Open-source privacy-first focus & recovery API backend for ShieldStrike Android app",
+  "repo": "https://github.com/shieldstrike-app/shieldstrike",
+  "owner": {
+    "username": "eee7654",
+    "email": "YOUR_GITHUB_EMAIL"
+  },
+  "records": {
+    "A": [
+      "5.78.49.23"
+    ]
+  }
+}
