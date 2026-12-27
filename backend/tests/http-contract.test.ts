@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { checkHttp } from '../../.agents/skills/backend-infrastructure-engineering/scripts/http-contract.mjs';
+import { checkHttp } from './helpers/httpContract.js';
 import { createApp } from '../src/app.js';
 import { loadConfig } from '../src/config.js';
 import type { ReportCategory } from '../src/db/models/BlocklistReport.js';
